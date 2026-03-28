@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="말씀과 함께">
+<meta name="theme-color" content="#3a6b4a">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>말씀과 함께</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&family=Hahmlet:wght@400;700&family=Noto+Serif+KR:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0" rel="stylesheet">
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+<style>
+:root {
+  --green: #3a6b4a;
+  --green-dark: #2d5239;
+  --beige: #f5efe6;
+  --beige-dark: #ede4d8;
+  --beige-mid: #d9cfc2;
+  --brown: #8b6f5e;
+  --brown-light: #c4a882;
+  --brown-dark: #5c4233;
+  --text: #2c1f14;
+  --text-mid: #5a4535;
+  --text-soft: #9a8778;
+  --border: #ddd0c0;
+  --white: #fffdf9;
+  --highlight: rgba(196,168,130,0.45);
+  --tab-h: 64px;
+  --fs: 15px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html, body { height: 100%; overflow: hidden; background: var(--beige); font-family: 'Noto Sans KR', sans-serif; color: var(--text); }
+
+.header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: var(--green); padding-top: env(safe-area-inset-top, 0);
+}
+.header-inner { padding: 14px 20px 12px; display: flex; align-items: flex-end; justify-content: space-between; }
+.app-name { font-size: 19px; font-weight: 700; color: white; letter-spacing: -0.5px; }
+.header-date { font-size: 11px; color: rgba(255,255,255,0.6); margin-top: 3px; }
+.header-ref { font-size: 19px; font-weight: 700; color: white; text-align: right; letter-spacing: -0.5px; }
+.header-title { font-size: 10px; color: rgba(255,255,255,0.6); margin-top: 2px; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 220px; }
+
+.tab-bar {
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 100;
+  background: var(--white); border-top: 1px solid var(--border);
+  display: flex; padding-bottom: env(safe-area-inset-bottom, 0);
+}
+.tab-btn {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 3px; background: none; border: none; cursor: pointer;
+  color: var(--text-soft); font-family: 'Noto Sans KR', sans-serif;
+  font-size: 10px; font-weight: 500; padding: 10px 0;
+}
+.tab-btn.active { color: var(--green); }
+.tab-icon { 
+  font-size: 24px; 
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0, 'wght' 300;
+  line-height: 1;
+}
+.tab-btn.active .tab-icon {
+  font-variation-settings: 'FILL' 1, 'wght' 400;
+}
+
+.main {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  overflow-y: auto; -webkit-overflow-scrolling: touch;
+  padding-top: calc(56px + env(safe-area-inset-top, 0));
+  padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom, 0) + 12px);
+  background: var(--beige);
+}
+.panel { display: none; }
+.panel.active { display: block; padding: 14px 16px; }
+#panel-calendar { padding: 14px 16px !important; }
+
+/* 주간 묵상 현황 위젯 */
+.week-tracker {
+  padding: 8px 0 10px;
+  border-top: 1px solid var(--beige-dark);
+  margin-top: 8px;
+}
+.week-tracker-top { display: none; }
+.week-tracker-title { display: none; }
+.week-days {
+  display: flex; justify-content: center; gap: 14px;
+}
+.week-day {
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+}
+.week-day-label {
+  font-size: 10px; font-weight: 600; color: var(--text-soft);
+}
+.week-day-circle {
+  width: 26px; height: 26px; border-radius: 50%;
+  border: 1.5px solid var(--border); background: var(--beige);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px; color: var(--text-soft); font-weight: 500;
+  transition: all 0.2s;
+}
+.week-day.today .week-day-circle {
+  border-color: var(--green); color: var(--green); font-weight: 700;
+  background: #eef4f0;
+}
+.week-day.done .week-day-circle {
+  background: var(--green); border-color: var(--green); color: white;
+}
+.week-day.done .week-day-label { color: var(--green); }
+.week-day-check {
+  font-family: 'Material Symbols Outlined';
+  font-size: 13px; font-variation-settings: 'FILL' 1, 'wght' 400;
+}
+
+.date-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); padding: 10px 8px; margin-bottom: 12px;
+}
+.nav-arrow {
+  background: none; border: 1px solid var(--border); border-radius: 10px;
+  font-size: 12px; color: var(--brown-dark); cursor: pointer;
+  padding: 7px 12px; font-family: 'Noto Sans KR', sans-serif; font-weight: 500;
+}
+.nav-arrow:disabled { color: var(--beige-mid); border-color: var(--beige-mid); }
+.nav-center { text-align: center; }
+.nav-date-text { font-size: 14px; font-weight: 500; color: var(--text); }
+.nav-day { font-size: 11px; color: var(--text-soft); margin-top: 2px; }
+
+.toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 7px 12px; margin-bottom: 12px; gap: 6px;
+  background: var(--white); border-radius: 14px; border: 1px solid var(--border);
+}
+.fs-group { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+.fs-label-s { font-size: 11px; color: var(--text-soft); }
+.fs-label-l { font-size: 15px; color: var(--text-soft); }
+.fs-btn {
+  background: var(--beige); border: 1px solid var(--border); border-radius: 8px;
+  width: 26px; height: 26px; font-size: 14px; font-weight: 500; color: var(--brown-dark);
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  font-family: 'Noto Sans KR', sans-serif; line-height: 1;
+}
+.fs-val { font-size: 11px; color: var(--text-mid); min-width: 26px; text-align: center; }
+.hl-group { display: flex; gap: 5px; }
+.hl-btn, .hl-undo-btn {
+  display: flex; align-items: center; gap: 3px;
+  background: var(--beige); border: 1px solid var(--border); border-radius: 10px;
+  padding: 6px 9px; cursor: pointer; font-size: 11px; color: var(--brown-dark);
+  font-family: 'Noto Sans KR', sans-serif; font-weight: 500;
+  white-space: nowrap; line-height: 1.2;
+}
+.hl-btn.active { background: var(--brown-dark); color: white; border-color: var(--brown-dark); }
+.hl-undo-btn.active { background: #8b3030; color: white; border-color: #8b3030; }
+
+/* 통일 카드 */
+.section-card {
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); border-left: 4px solid var(--green);
+  margin-bottom: 12px; overflow: hidden;
+}
+.section-card .card-header {
+  padding: 12px 18px 10px; border-bottom: 1px solid var(--beige-dark);
+  display: flex; align-items: center; gap: 10px;
+}
+.card-icon { 
+  font-size: 22px; flex-shrink: 0; color: var(--green);
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0, 'wght' 300;
+  line-height: 1;
+}
+.card-title {
+  font-family: 'Noto Sans KR', sans-serif;
+  font-size: 17px; font-weight: 700; color: var(--brown-dark); letter-spacing: -0.3px;
+}
+.section-card .card-body {
+  padding: 10px 18px 16px; font-size: var(--fs); line-height: 1.95;
+  color: var(--text-mid); white-space: pre-line;
+}
+.section-card.god-card .card-body {
+  padding: 10px 18px 0; font-size: var(--fs); line-height: 1.95;
+  color: var(--text-mid); white-space: pre-line;
+}
+.section-card.verse-card .card-body {
+  padding: 4px 18px 16px !important;
+}
+
+/* 말씀 본문 */
+.verse-ref-line { font-size: 12px; color: var(--text-soft); margin-top: 0; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--beige-dark); }
+.verse-badge { font-size: 11px; color: var(--text-soft); background: var(--beige); border: 1px solid var(--border); padding: 3px 10px; border-radius: 20px; margin-left: auto; }
+
+/* ★ verse-body: 각 글자를 span으로 감싸서 터치 드래그 감지 */
+.verse-body {
+  font-family: 'Nanum Myeongjo', serif;
+  font-size: var(--fs); line-height: 2.15; color: var(--text);
+  /* 기본 선택 막기 — 터치 드래그로만 작동 */
+  user-select: none; -webkit-user-select: none;
+}
+/* 글자 단위 span */
+.verse-body .ch { display: inline; }
+/* 형광펜 표시 */
+.verse-body .ch.hl { background: var(--highlight); border-radius: 1px; }
+/* 취소 모드 hover 표시 */
+body.erase-mode .verse-body .ch.hl { background: rgba(180,70,70,0.25); }
+
+/* br 태그 옆 span 처리 */
+.verse-body br { display: block; content: ''; }
+
+/* 하나님 2단 */
+/* 하나님 선택 박스 */
+
+.god-options { display: flex; flex-direction: column; gap: 7px; padding-top: 10px; }
+.god-option { border: 1.5px solid var(--border); border-radius: 12px; padding: 11px 16px; font-size: var(--fs); color: var(--text-mid); cursor: pointer; transition: all 0.15s; background: var(--beige); font-family: "Noto Sans KR", sans-serif; line-height: 1.5; text-align: left; width: 100%; }
+.god-option.selected { border-color: var(--green); background: var(--white); color: var(--green); font-weight: 500; }
+.god-option.selected::before { content: "✓ "; font-weight: 700; }
+/* 적용하기 선택 박스 — god-option과 동일 스타일 공유 */
+.apply-option {
+  border: 1.5px solid var(--border); border-radius: 12px;
+  padding: 13px 16px; font-size: var(--fs); color: var(--text-mid);
+  cursor: pointer; transition: all 0.15s; background: var(--beige);
+  font-family: 'Noto Sans KR', sans-serif; line-height: 1.5; text-align: left;
+  width: 100%;
+}
+.apply-option.selected {
+  border-color: var(--brown-light); background: var(--white);
+  color: var(--brown-dark); font-weight: 500;
+}
+.apply-option.selected::before { content: "✓ "; font-weight: 700; }
+/* 섹션 내 소제목 + 입력 영역 */
+.sub-input-section { padding-top: 10px; border-top: 1px solid var(--beige-dark); }
+.sub-input-label {
+  font-size: 14px; font-weight: 600; color: var(--text-mid);
+  margin-bottom: 6px; line-height: 1.5;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* 기도 */
+.pray-card .card-title { color: var(--green); }
+.pray-card .card-body { font-family: 'Nanum Myeongjo', serif; line-height: 2.15; color: var(--text); }
+
+/* 입력 카드 */
+.input-card {
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); border-left: 4px solid var(--brown-light);
+  margin-bottom: 12px; overflow: hidden;
+}
+.input-card .card-header { padding: 12px 18px 12px; border-bottom: 1px solid var(--beige-dark); display: flex; align-items: center; gap: 10px; }
+.input-card .card-title { font-size: 17px; color: var(--brown-dark); }
+.input-card .card-body { padding: 10px 18px 16px; }
+.record-textarea {
+  width: 100%; border: 1px solid var(--border); border-radius: 10px;
+  padding: 10px 12px; font-size: var(--fs); line-height: 1.75; color: var(--text);
+  font-family: 'Noto Sans KR', sans-serif; resize: none; outline: none;
+  min-height: 80px; background: var(--beige);
+}
+.record-textarea:focus { border-color: var(--brown-light); }
+.save-btn {
+  margin-top: 10px; width: 100%; background: var(--green); color: white;
+  border: none; border-radius: 10px; padding: 13px; font-size: 14px; font-weight: 500;
+  font-family: 'Noto Sans KR', sans-serif; cursor: pointer;
+}
+.save-btn:active { background: var(--green-dark); }
+
+/* 묵상완료 버튼 */
+.complete-bar {
+  position: fixed; bottom: calc(var(--tab-h) + env(safe-area-inset-bottom, 0));
+  left: 0; right: 0; z-index: 90;
+  padding: 10px 16px;
+  background: linear-gradient(to top, var(--beige) 60%, transparent);
+  display: none; justify-content: center;
+}
+.complete-bar.show { display: flex; }
+.complete-btn {
+  background: var(--green); color: white; border: none;
+  border-radius: 24px; padding: 14px 40px;
+  font-size: 15px; font-weight: 700;
+  font-family: 'Noto Sans KR', sans-serif;
+  cursor: pointer; display: flex; align-items: center; gap: 8px;
+  box-shadow: 0 4px 16px rgba(58,107,74,0.35);
+  letter-spacing: -0.3px;
+}
+.complete-btn:active { transform: scale(0.97); }
+
+.finish-bar {
+  display: none; position: sticky; bottom: 0;
+  background: var(--white); border-top: 1px solid var(--border);
+  padding: 10px 16px; z-index: 50; justify-content: center; margin: 0 -16px;
+}
+.finish-bar.show { display: flex; }
+.finish-btn {
+  background: var(--brown-dark); color: white; border: none;
+  border-radius: 22px; padding: 12px 36px; font-size: 14px; font-weight: 500;
+  font-family: 'Noto Sans KR', sans-serif; cursor: pointer;
+}
+
+.history-item {
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); border-left: 4px solid var(--green);
+  padding: 14px 16px; margin-bottom: 10px;
+}
+/* 묵상 실천 체크 */
+.hist-check-row {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 8px;
+}
+.hist-check-btn {
+  display: flex; align-items: center; gap: 6px;
+  background: var(--beige); border: 1.5px solid var(--border);
+  border-radius: 20px; padding: 5px 12px; cursor: pointer;
+  font-size: 11px; font-weight: 600; color: var(--text-soft);
+  font-family: 'Noto Sans KR', sans-serif; transition: all 0.2s;
+  white-space: nowrap;
+}
+.hist-check-btn.checked {
+  background: var(--green); border-color: var(--green);
+  color: white;
+}
+.hist-check-icon {
+  font-family: 'Material Symbols Outlined';
+  font-size: 15px; line-height: 1;
+  font-variation-settings: 'FILL' 0, 'wght' 300;
+}
+.hist-check-btn.checked .hist-check-icon {
+  font-variation-settings: 'FILL' 1, 'wght' 400;
+}
+
+.hist-date { font-size: 11px; color: var(--text-soft); margin-bottom: 3px; }
+.hist-ref { font-size: 13px; font-weight: 700; color: var(--green); margin-bottom: 8px; }
+.hist-section-label { font-size: 11px; font-weight: 700; color: var(--text-soft); margin-top: 10px; margin-bottom: 4px; }
+.hist-note { font-size: 13px; line-height: 1.8; color: var(--text-mid); }
+
+/* 기도제목 */
+.prayer-input-card {
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); border-left: 4px solid var(--green);
+  padding: 16px 18px; margin-bottom: 14px;
+}
+.prayer-input-title {
+  font-size: 15px; font-weight: 700; color: var(--brown-dark);
+  font-family: 'Noto Sans KR', sans-serif; margin-bottom: 12px;
+  display: flex; align-items: center; gap: 8px;
+}
+.prayer-name-row {
+  display: flex; gap: 8px; margin-bottom: 10px;
+}
+.prayer-name-input {
+  flex: 0 0 90px; border: 1px solid var(--border); border-radius: 10px;
+  padding: 10px 12px; font-size: 14px; color: var(--text);
+  font-family: 'Noto Sans KR', sans-serif; outline: none;
+  background: var(--beige);
+}
+.prayer-name-input:focus { border-color: var(--green); }
+.prayer-content-input {
+  flex: 1; border: 1px solid var(--border); border-radius: 10px;
+  padding: 10px 12px; font-size: 14px; color: var(--text);
+  font-family: 'Noto Sans KR', sans-serif; outline: none;
+  background: var(--beige); resize: none; min-height: 80px;
+}
+.prayer-content-input:focus { border-color: var(--green); }
+.prayer-submit-btn {
+  width: 100%; background: var(--green); color: white;
+  border: none; border-radius: 10px; padding: 13px;
+  font-size: 14px; font-weight: 600; cursor: pointer;
+  font-family: 'Noto Sans KR', sans-serif; margin-top: 2px;
+}
+.prayer-submit-btn:active { background: var(--green-dark); }
+.prayer-list-label {
+  font-size: 12px; font-weight: 700; color: var(--text-soft);
+  margin-bottom: 10px; padding-left: 2px;
+}
+.prayer-item {
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); border-left: 4px solid var(--brown-light);
+  padding: 14px 16px; margin-bottom: 10px;
+}
+.prayer-item-header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 6px;
+}
+.prayer-item-name {
+  font-size: 12px; font-weight: 700; color: var(--green);
+}
+.prayer-item-date {
+  font-size: 11px; color: var(--text-soft);
+}
+.prayer-item-content {
+  font-size: 14px; line-height: 1.75; color: var(--text);
+}
+.prayer-delete-btn {
+  background: none; border: none; cursor: pointer;
+  color: var(--text-soft); padding: 4px;
+  font-family: 'Material Symbols Outlined';
+  font-size: 18px; line-height: 1;
+  font-variation-settings: 'FILL' 0, 'wght' 300;
+  border-radius: 6px; transition: all 0.15s;
+}
+.prayer-delete-btn:active { color: #c0392b; }
+.prayer-amen-btn {
+  margin-top: 10px; display: flex; align-items: center; gap: 5px;
+  background: none; border: 1px solid var(--border); border-radius: 20px;
+  padding: 5px 12px; font-size: 12px; color: var(--text-soft);
+  font-family: 'Noto Sans KR', sans-serif; cursor: pointer;
+}
+.prayer-amen-btn.prayed {
+  background: var(--green-light, #eef4f0); border-color: var(--green);
+  color: var(--green); font-weight: 600;
+}
+
+/* 로그인 화면 */
+.login-overlay {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: var(--beige); z-index: 1000;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: flex-start;
+  padding: env(safe-area-inset-top, 40px) 24px 32px;
+  padding-top: max(env(safe-area-inset-top, 0px) + 60px, 80px);
+  overflow-y: auto;
+}
+.login-logo {
+  font-size: 28px; font-weight: 700; color: var(--green);
+  font-family: 'Noto Sans KR', sans-serif; margin-bottom: 6px;
+  display: flex; align-items: center; gap: 8px;
+}
+.login-sub { font-size: 13px; color: var(--text-soft); margin-bottom: 36px; }
+.login-card {
+  background: var(--white); border-radius: 20px;
+  border: 1px solid var(--border); padding: 24px 22px;
+  width: 100%; max-width: 340px;
+}
+.login-tab-row {
+  display: flex; gap: 0; margin-bottom: 20px;
+  background: var(--beige); border-radius: 10px; padding: 3px;
+}
+.login-tab {
+  flex: 1; padding: 8px; text-align: center;
+  font-size: 13px; font-weight: 600; color: var(--text-soft);
+  cursor: pointer; border-radius: 8px; border: none; background: none;
+  font-family: 'Noto Sans KR', sans-serif; transition: all 0.2s;
+}
+.login-tab.active { background: var(--white); color: var(--green); box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+.login-input {
+  width: 100%; border: 1px solid var(--border); border-radius: 12px;
+  padding: 13px 14px; font-size: 14px; color: var(--text);
+  font-family: 'Noto Sans KR', sans-serif; outline: none;
+  background: var(--beige); margin-bottom: 10px;
+}
+.login-input:focus { border-color: var(--green); background: var(--white); }
+.pin-row { display: flex; gap: 8px; margin-bottom: 10px; }
+.pin-input {
+  flex: 1; border: 1px solid var(--border); border-radius: 12px;
+  padding: 13px 0; font-size: 18px; font-weight: 700; color: var(--text);
+  font-family: 'Noto Sans KR', sans-serif; outline: none;
+  background: var(--beige); text-align: center; letter-spacing: 2px;
+}
+.pin-input:focus { border-color: var(--green); background: var(--white); }
+.login-btn {
+  width: 100%; background: var(--green); color: white; border: none;
+  border-radius: 12px; padding: 14px; font-size: 15px; font-weight: 700;
+  font-family: 'Noto Sans KR', sans-serif; cursor: pointer; margin-top: 4px;
+}
+.login-btn:active { background: var(--green-dark); }
+.login-error { font-size: 12px; color: #c0392b; text-align: center; margin-top: 8px; min-height: 18px; }
+.user-badge {
+  display: flex; align-items: center; gap: 4px;
+  background: rgba(255,255,255,0.18); border-radius: 20px;
+  padding: 3px 8px; cursor: pointer;
+}
+.user-badge-name { font-size: 11px; color: white; font-weight: 600; }
+
+/* 교회일정 */
+/* 카테고리 색상 */
+.cat-church { border-left-color: var(--green) !important; }
+.cat-birthday { border-left-color: #e74c8b !important; }
+.cat-school { border-left-color: #2471a3 !important; }
+.cat-dot-church { background: var(--green) !important; }
+.cat-dot-birthday { background: #e74c8b !important; }
+.cat-dot-school { background: #2471a3 !important; }
+.cat-badge {
+  display: inline-block; font-size: 10px; font-weight: 700;
+  padding: 2px 7px; border-radius: 10px; margin-left: 6px;
+  vertical-align: middle;
+}
+.cat-badge-church { background: #eef4f0; color: var(--green); }
+.cat-badge-birthday { background: #fde8f2; color: #e74c8b; }
+.cat-badge-school { background: #e8f2fb; color: #2471a3; }
+/* 달력 날짜 점 여러개 */
+.cal-day-dots { display: flex; gap: 2px; margin-top: 2px; justify-content: center; }
+.cal-day-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--brown-light); }
+
+.cal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 12px; padding: 0 2px;
+}
+.cal-month-label { font-size: 16px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+.cal-nav-btn {
+  background: var(--white); border: 1px solid var(--border); border-radius: 10px;
+  width: 34px; height: 34px; cursor: pointer; font-size: 14px; color: var(--brown);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0, 'wght' 300;
+}
+.cal-grid {
+  background: var(--white); border-radius: 16px;
+  border: 1px solid var(--border); overflow: hidden;
+  margin-bottom: 14px; width: 100%; max-width: 100%;
+}
+.cal-days { display: grid; grid-template-columns: repeat(7,1fr); max-width: 100%; overflow: hidden; }
+.cal-day { min-width: 0; overflow: hidden; }
+.cal-dow-row {
+  display: grid; grid-template-columns: repeat(7,1fr);
+  border-bottom: 1px solid var(--beige-dark);
+}
+.cal-dow {
+  text-align: center; font-size: 11px; font-weight: 700;
+  padding: 8px 0; color: var(--text-soft);
+}
+.cal-dow:first-child { color: #c0392b; }
+.cal-dow:last-child { color: #2471a3; }
+.cal-days { display: grid; grid-template-columns: repeat(7,1fr); }
+.cal-day {
+  aspect-ratio: 1; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; cursor: pointer;
+  position: relative; font-size: 13px; color: var(--text);
+  border-radius: 0;
+}
+.cal-day.other-month { color: var(--beige-mid); }
+.cal-day.today .cal-day-num {
+  background: var(--green); color: white; border-radius: 50%;
+  width: 26px; height: 26px; display: flex; align-items: center; justify-content: center;
+  font-weight: 700;
+}
+/* has-event::after 제거 — cal-day-dots로 대체 */
+.cal-day.selected .cal-day-num {
+  background: var(--beige-dark); border-radius: 50%;
+  width: 26px; height: 26px; display: flex; align-items: center; justify-content: center;
+}
+.cal-event-section { margin-bottom: 10px; }
+.cal-event-label {
+  font-size: 11px; font-weight: 700; color: var(--text-soft);
+  margin-bottom: 8px; letter-spacing: 0.5px;
+}
+.event-item {
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); border-left: 4px solid var(--green);
+  padding: 12px 16px; margin-bottom: 8px;
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+}
+.event-item-left {}
+.event-item-date { font-size: 11px; color: var(--text-soft); margin-bottom: 3px; }
+.event-item-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.event-item-meta { font-size: 12px; color: var(--text-soft); }
+.event-delete-btn {
+  background: none; border: none; cursor: pointer; color: var(--text-soft);
+  font-family: 'Material Symbols Outlined'; font-size: 18px; flex-shrink: 0;
+  font-variation-settings: 'FILL' 0, 'wght' 300; padding: 2px;
+}
+.event-add-card {
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); border-left: 4px solid var(--brown-light);
+  padding: 16px 18px; margin-bottom: 12px;
+}
+.event-add-title {
+  font-size: 14px; font-weight: 700; color: var(--brown-dark);
+  margin-bottom: 12px; display: flex; align-items: center; gap: 6px;
+}
+.event-input {
+  width: 100%; border: 1px solid var(--border); border-radius: 10px;
+  padding: 10px 12px; font-size: 14px; color: var(--text);
+  font-family: 'Noto Sans KR', sans-serif; outline: none;
+  background: var(--beige); margin-bottom: 8px;
+}
+.event-input:focus { border-color: var(--green); }
+.event-input-row { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.event-add-btn {
+  width: 100%; background: var(--green); color: white; border: none;
+  border-radius: 10px; padding: 12px; font-size: 14px; font-weight: 600;
+  font-family: 'Noto Sans KR', sans-serif; cursor: pointer; margin-top: 4px;
+}
+
+/* 관리자 메뉴 */
+.admin-panel {
+  background: var(--white); border-radius: 14px;
+  border: 1px solid var(--border); border-left: 4px solid var(--brown-dark);
+  padding: 16px 18px; margin-bottom: 14px;
+}
+.admin-panel-title {
+  font-size: 15px; font-weight: 700; color: var(--brown-dark);
+  margin-bottom: 12px; display: flex; align-items: center; gap: 8px;
+}
+.admin-member-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 0; border-bottom: 1px solid var(--beige-dark);
+  font-size: 14px;
+}
+.admin-member-item:last-child { border-bottom: none; }
+.admin-member-name { font-weight: 600; color: var(--text); }
+.admin-member-badge {
+  font-size: 11px; padding: 3px 8px; border-radius: 20px;
+  background: var(--green-light, #eef4f0); color: var(--green); font-weight: 600;
+}
+
+.empty { text-align: center; padding: 52px 20px; color: var(--text-soft); }
+.empty-icon { font-size: 36px; margin-bottom: 12px; }
+.empty-text { font-size: 14px; line-height: 1.75; }
+.loading { text-align: center; padding: 64px 20px; color: var(--text-soft); }
+.dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--brown-light); margin: 0 3px; animation: bou 1.2s infinite; }
+.dot:nth-child(2){animation-delay:.2s} .dot:nth-child(3){animation-delay:.4s}
+@keyframes bou{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-7px)}}
+.toast {
+  position: fixed; bottom: calc(var(--tab-h) + env(safe-area-inset-bottom,0) + 14px);
+  left: 50%; transform: translateX(-50%) translateY(10px);
+  background: var(--brown-dark); color: white; border-radius: 20px;
+  padding: 10px 20px; font-size: 13px; opacity: 0;
+  transition: all 0.25s; pointer-events: none; white-space: nowrap; z-index: 300;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.fade-in { animation: fi 0.3s ease; }
+@keyframes fi{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+
+<!-- 로그인 오버레이 -->
+<div class="login-overlay" id="loginOverlay">
+  <div class="login-logo" style="font-family:'Hahmlet',serif;font-size:32px;margin-bottom:8px;">
+    말씀과 함께
+  </div>
+  <div class="login-sub" style="font-family:'Noto Serif KR',serif;font-size:14px;color:var(--text-soft);margin-bottom:48px;">창원한길교회 중고등부</div>
+  <div class="login-card">
+
+    <div class="login-tab-row">
+      <button class="login-tab active" id="tabSignin" onclick="switchLoginTab('signin')">로그인</button>
+      <button class="login-tab" id="tabSignup" onclick="switchLoginTab('signup')">처음이에요</button>
+    </div>
+    <div id="loginForm">
+      <div style="position:relative;">
+        <input class="login-input" id="loginName" placeholder="닉네임" maxlength="10">
+        <div id="recentNames" style="display:none;position:absolute;left:0;right:0;background:var(--white);border:1px solid var(--border);border-radius:10px;margin-top:2px;z-index:10;overflow:hidden;"></div>
+      </div>
+      <input class="login-input pin-input" id="loginPin" placeholder="PIN 4자리" maxlength="4" type="password" inputmode="numeric">
+      <button class="login-btn" onclick="doLogin()">입장하기</button>
+      <div class="login-error" id="loginError"></div>
+    </div>
+    <div id="signupForm" style="display:none;">
+      <input class="login-input" id="signupName" placeholder="닉네임 (2~10자)" maxlength="10">
+      <input class="login-input pin-input" id="signupPin" placeholder="PIN 4자리 설정" maxlength="4" type="password" inputmode="numeric">
+      <input class="login-input pin-input" id="signupPin2" placeholder="PIN 확인" maxlength="4" type="password" inputmode="numeric">
+      <button class="login-btn" onclick="doSignup()">가입하기</button>
+      <div class="login-error" id="signupError"></div>
+    </div>
+  </div>
+</div>
+
+<div class="header">
+  <div class="header-inner">
+    <div>
+      <div class="app-name">✦ 말씀과 함께</div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:3px;">
+        <div class="header-date" id="headerDate">오늘의 묵상</div>
+        <div class="user-badge" onclick="showLogout()" id="userBadge" style="display:none;">
+          <span class="material-symbols-outlined" style="font-size:12px;color:white;">person</span>
+          <span class="user-badge-name" id="userBadgeName"></span>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:right;">
+      <div class="header-ref" id="headerRef"></div>
+      <div class="header-title" id="headerTitle">로딩 중...</div>
+    </div>
+  </div>
+</div>
+
+<div class="main" id="mainScroll">
+  <div class="panel active" id="panel-devotion">
+    <div class="loading" id="loadingState">
+      <div><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+      <div style="margin-top:12px;font-size:13px;">말씀을 불러오는 중...</div>
+    </div>
+    <div id="devotionContent" style="display:none;"></div>
+  </div>
+  <div class="panel" id="panel-history">
+    <div style="font-size:12px;font-weight:700;color:var(--text-soft);margin-bottom:10px;margin-top:8px;">내가 기록한 묵상</div>
+    <div id="historyList"></div>
+  </div>
+  <div class="panel" id="panel-calendar">
+    <div class="date-nav" style="margin-bottom:12px;margin-top:8px;">
+      <button class="nav-arrow" onclick="calMove(-1)">← 이전</button>
+      <div class="nav-center">
+        <div class="nav-date-text" id="calMonthLabel"></div>
+      </div>
+      <button class="nav-arrow" onclick="calMove(1)">다음 →</button>
+    </div>
+    <div class="cal-grid">
+      <div class="cal-dow-row">
+        <div class="cal-dow">일</div><div class="cal-dow">월</div>
+        <div class="cal-dow">화</div><div class="cal-dow">수</div>
+        <div class="cal-dow">목</div><div class="cal-dow">금</div>
+        <div class="cal-dow">토</div>
+      </div>
+      <div class="cal-days" id="calDays"></div>
+    </div>
+    <div class="cal-event-label" id="calEventLabel">이번 달 일정</div>
+    <div id="calEventList"></div>
+    <div class="event-add-card" id="eventAddCard" style="display:none;">
+      <div class="event-add-title">
+        <span class="material-symbols-outlined" style="font-size:16px;">add_circle</span>
+        일정 추가
+      </div>
+      <input class="event-input" id="evTitle" placeholder="일정 제목">
+      <div class="event-input-row">
+        <div style="position:relative;">
+          <div style="font-size:11px;color:var(--text-soft);font-weight:600;margin-bottom:4px;padding-left:2px;">시작일</div>
+          <input class="event-input" id="evDateStart" type="date" style="margin-bottom:0;">
+        </div>
+        <div style="position:relative;">
+          <div style="font-size:11px;color:var(--text-soft);font-weight:600;margin-bottom:4px;padding-left:2px;">종료일 <span style="font-weight:400;">(하루짜리면 비워도 됩니다)</span></div>
+          <input class="event-input" id="evDateEnd" type="date" style="margin-bottom:0;">
+        </div>
+      </div>
+      <input class="event-input" id="evTime" placeholder="시간 (예: 오후 2시)">
+      <input class="event-input" id="evPlace" placeholder="장소 (선택)">
+      <div style="display:flex;gap:8px;margin-bottom:8px;">
+        <button class="cat-select-btn active" id="cat-church" onclick="selectCat('church')" style="flex:1;padding:9px 4px;border-radius:10px;border:1.5px solid var(--green);background:#eef4f0;color:var(--green);font-size:12px;font-weight:700;cursor:pointer;font-family:'Noto Sans KR',sans-serif;">⛪ 교회행사</button>
+        <button class="cat-select-btn" id="cat-birthday" onclick="selectCat('birthday')" style="flex:1;padding:9px 4px;border-radius:10px;border:1.5px solid var(--border);background:var(--beige);color:var(--text-soft);font-size:12px;font-weight:700;cursor:pointer;font-family:'Noto Sans KR',sans-serif;">🎂 생일</button>
+        <button class="cat-select-btn" id="cat-school" onclick="selectCat('school')" style="flex:1;padding:9px 4px;border-radius:10px;border:1.5px solid var(--border);background:var(--beige);color:var(--text-soft);font-size:12px;font-weight:700;cursor:pointer;font-family:'Noto Sans KR',sans-serif;">🏫 학교일정</button>
+      </div>
+      <button class="event-add-btn" onclick="addEvent()">일정 등록하기</button>
+    </div>
+  </div>
+  <div class="panel" id="panel-prayer">
+    <div class="prayer-input-card">
+      <div class="prayer-input-title">
+        <span class="material-symbols-outlined" style="font-size:18px;color:var(--green);">volunteer_activism</span>
+        기도요청하기
+      </div>
+      <input class="prayer-name-input" id="prayerName" placeholder="이름 (선택)" maxlength="10" style="width:100%;margin-bottom:8px;">
+      <textarea class="prayer-content-input" id="prayerContent" placeholder="기도제목을 적어주세요..." style="width:100%;"></textarea>
+      <button class="prayer-submit-btn" onclick="submitPrayer()">기도제목 올리기</button>
+    </div>
+    <div class="prayer-list-label">모든 기도제목</div>
+    <div id="prayerList"></div>
+  </div>
+</div>
+
+<div class="complete-bar" id="completeBar">
+  <button class="complete-btn" onclick="completeDevotion()">
+    <span class="material-symbols-outlined" style="font-size:18px;">check_circle</span>
+    묵상 완료
+  </button>
+</div>
+
+<div class="tab-bar">
+  <button class="tab-btn active" onclick="switchTab('devotion',this)"><span class="tab-icon">menu_book</span><span>말씀묵상</span></button>
+  <button class="tab-btn" onclick="switchTab('history',this)"><span class="tab-icon">edit_note</span><span>내 묵상</span></button>
+  <button class="tab-btn" onclick="switchTab('prayer',this)"><span class="tab-icon">favorite</span><span>기도제목</span></button>
+  <button class="tab-btn" onclick="switchTab('calendar',this)"><span class="tab-icon">event</span><span>교회일정</span></button>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const API_URL='https://script.google.com/macros/s/AKfycbxQFwD1q-oUs21N0Fmxzg2Mt1Ag3ct9C1gKcX6Svs9VrUBIul3_2a4jOI6DDge420dwjw/exec';
+const DAYS=['일','월','화','수','목','금','토'];
+let allData=[],validData=[],curIdx=0;
+let hlMode=false, eraseMode=false;
+let fontSize=parseInt(localStorage.getItem('fs')||'15');
+let myNotes=JSON.parse(localStorage.getItem('my_devotion_notes')||'[]');
+let highlights=JSON.parse(localStorage.getItem('my_highlights')||'{}');
+
+function fmtDate(iso){const d=new Date(iso);return`${d.getFullYear()}년 ${d.getMonth()+1}월 ${d.getDate()}일`;}
+function fmtDay(iso){return DAYS[new Date(iso).getDay()]+'요일';}
+function dateKey(iso){const d=new Date(iso);return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
+function esc(s){return(s||'').replace(/'/g,"\\'");}
+
+function formatContent(s){
+  if(!s)return'';
+  return s
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+    .replace(/(✦[^\n]+)/g,'<strong>$1</strong>')
+    .replace(/\n/g,'<br>');
+}
+function escHtml(s){return(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>');}
+
+// ★ 말씀 본문을 글자 단위 span으로 분해
+function buildVerseHtml(text, savedData){
+  // savedData: [{idx, hl:true}, ...] 형태로 저장
+  const chars = [...text]; // 유니코드 안전 분리
+  return chars.map((ch, i) => {
+    const isHl = savedData && savedData[i];
+    if(ch === '\n') return `<br data-i="${i}">`;
+    const escaped = ch.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    return `<span class="ch${isHl?' hl':''}" data-i="${i}">${escaped}</span>`;
+  }).join('');
+}
+
+// 저장: 어떤 인덱스가 hl인지 배열로
+function saveHighlightState(dk){
+  const vb = document.getElementById('verseBody');
+  if(!vb) return;
+  const hlSet = {};
+  vb.querySelectorAll('.ch.hl').forEach(el => {
+    hlSet[el.dataset.i] = true;
+  });
+  highlights[dk] = hlSet;
+  localStorage.setItem('my_highlights', JSON.stringify(highlights));
+}
+
+function switchTab(tab,btn){
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('panel-'+tab).classList.add('active');
+  document.getElementById('mainScroll').scrollTop=0;
+  if(tab==='history') renderHistory();
+  if(tab==='prayer') renderPrayers();
+  if(tab==='calendar'){ renderCalendar(); }
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200);}
+
+function changeFs(delta){
+  fontSize=Math.min(20,Math.max(12,fontSize+delta));
+  localStorage.setItem('fs',fontSize);
+  document.documentElement.style.setProperty('--fs',fontSize+'px');
+  const v=document.getElementById('fsVal');if(v)v.textContent=fontSize+'px';
+}
+
+function toggleHl(){
+  eraseMode=false;
+  hlMode=!hlMode;
+  updateHlUI();
+}
+function toggleErase(){
+  hlMode=false;
+  eraseMode=!eraseMode;
+  updateHlUI();
+}
+function updateHlUI(){
+  const btn=document.getElementById('hlBtn');
+  const eBtn=document.getElementById('hlEraseBtn');
+  const bar=document.getElementById('finishBar');
+  if(btn){btn.classList.toggle('active',hlMode);btn.innerHTML=hlMode?'✏️ 긋는 중':'✏️ 밑줄 긋기';}
+  if(eBtn){eBtn.classList.toggle('active',eraseMode);eBtn.innerHTML=eraseMode?'🗑 취소 중':'🗑 밑줄 취소';}
+  document.body.classList.toggle('erase-mode',eraseMode);
+  if(bar)bar.classList.toggle('show',hlMode||eraseMode);
+}
+
+function finishHl(){
+  if(validData[curIdx]){
+    const dk=dateKey(validData[curIdx]['날짜']);
+    saveHighlightState(dk);
+    showToast('저장되었어요 ✦');
+  }
+  hlMode=false; eraseMode=false;
+  document.body.classList.remove('erase-mode');
+  updateHlUI();
+  const bar=document.getElementById('finishBar');
+  if(bar)bar.classList.remove('show');
+}
+
+// ★ 터치 — 단어 단위 하이라이트 (공백 포함 연속 밑줄)
+let touchDrawing=false;
+let lastHlWordEnd=-1;
+
+function onVerseTouch(e){
+  if(!hlMode && !eraseMode) return;
+  e.preventDefault();
+  touchDrawing=true;
+  lastHlWordEnd=-1;
+  handleTouchPoint(e.touches[0]);
+}
+function onVerseMove(e){
+  if(!touchDrawing || (!hlMode && !eraseMode)) return;
+  e.preventDefault();
+  handleTouchPoint(e.touches[0]);
+}
+function onVerseEnd(e){
+  touchDrawing=false;
+  lastHlWordEnd=-1;
+}
+
+function handleTouchPoint(touch){
+  const el=document.elementFromPoint(touch.clientX, touch.clientY);
+  if(!el || !el.classList.contains('ch')) return;
+  const vb=document.getElementById('verseBody');
+  if(!vb || !vb.contains(el)) return;
+
+  const allCh = Array.from(vb.querySelectorAll('.ch'));
+  const pos = allCh.indexOf(el);
+  if(pos < 0) return;
+
+  // 단어 시작 찾기
+  let start = pos;
+  while(start > 0){
+    const prev = allCh[start-1];
+    const ch = prev.textContent;
+    if(ch === ' ' || ch === '\n' || ch === '') break;
+    if(isWordBoundary(prev, allCh[start])) break;
+    start--;
+  }
+  // 단어 끝 찾기
+  let end = pos;
+  while(end < allCh.length-1){
+    const next = allCh[end+1];
+    const ch = next.textContent;
+    if(ch === ' ' || ch === '\n' || ch === '') break;
+    if(isWordBoundary(allCh[end], next)) break;
+    end++;
+  }
+
+  if(hlMode){
+    // 이전 단어 끝과 현재 단어 사이 공백 포함 채우기
+    const fillFrom = (lastHlWordEnd >= 0 && lastHlWordEnd <= start) ? lastHlWordEnd : start;
+    for(let i=fillFrom; i<=end; i++){
+      allCh[i].classList.add('hl');
+    }
+    lastHlWordEnd = end + 1;
+  } else if(eraseMode){
+    // 단어 + 앞뒤 공백 제거
+    let eraseStart = start;
+    let eraseEnd = end;
+    while(eraseStart > 0 && allCh[eraseStart-1].textContent === ' ') eraseStart--;
+    while(eraseEnd < allCh.length-1 && allCh[eraseEnd+1].textContent === ' ') eraseEnd++;
+    for(let i=eraseStart; i<=eraseEnd; i++){
+      allCh[i].classList.remove('hl');
+    }
+  }
+}
+
+function isWordBoundary(a, b){
+  // a 다음에 br 노드가 있으면 경계
+  let node = a.nextSibling;
+  while(node && node !== b){
+    if(node.nodeName === 'BR') return true;
+    node = node.nextSibling;
+  }
+  return false;
+}
+
+// verse-body에 터치 이벤트 등록 (렌더 후 호출)
+function attachVerseTouch(){
+  const vb=document.getElementById('verseBody');
+  if(!vb)return;
+  vb.addEventListener('touchstart', onVerseTouch, {passive:false});
+  vb.addEventListener('touchmove', onVerseMove, {passive:false});
+  vb.addEventListener('touchend', onVerseEnd, {passive:true});
+}
+
+function moveDate(dir){
+  curIdx=Math.max(0,Math.min(validData.length-1,curIdx+dir));
+  renderDevotion(validData[curIdx]);
+  document.getElementById('mainScroll').scrollTop=0;
+}
+
+async function loadData(){
+  try{
+    const res=await fetch(API_URL);
+    const json=await res.json();
+    allData=json.filter(r=>r['날짜']);
+    validData=allData.filter(r=>r['말씀']&&r['말씀'].trim());
+    const today=new Date();today.setHours(0,0,0,0);
+    let best=0;
+    for(let i=0;i<validData.length;i++){
+      const d=new Date(validData[i]['날짜']);d.setHours(0,0,0,0);
+      if(d<=today)best=i;
+    }
+    curIdx=best;renderDevotion(validData[curIdx]);
+  renderWeekTracker();
+  }catch(e){
+    document.getElementById('loadingState').innerHTML='<div style="color:var(--brown);font-size:14px;line-height:1.7;">데이터를 불러올 수 없어요.<br>잠시 후 다시 시도해주세요.</div>';
+  }
+}
+
+function getNoteData(dk){return myNotes.find(n=>n.date===dk)||{date:dk,godSelected:[],applySelected:[]};}
+
+// 적용 옵션 토글
+// 하나님 옵션 토글 — 선택/해제
+function toggleGodOption(idx, dk, ref, title){
+  const noteIdx=myNotes.findIndex(n=>n.date===dk);
+  let note;
+  if(noteIdx>=0){ note=myNotes[noteIdx]; }
+  else { note={date:dk,ref,title,godSelected:[],apply:''}; myNotes.unshift(note); myNotes.sort((a,b)=>b.date.localeCompare(a.date)); }
+  if(!note.godSelected) note.godSelected=[];
+  const pos=note.godSelected.indexOf(idx);
+  if(pos>=0) note.godSelected.splice(pos,1);
+  else note.godSelected.push(idx);
+  note.ref=ref; note.title=title;
+  localStorage.setItem('my_devotion_notes',JSON.stringify(myNotes));
+  document.querySelectorAll('.god-option').forEach((btn,i)=>{
+    btn.classList.toggle('selected', note.godSelected.includes(i));
+  });
+  updateCompleteBar();
+  saveNoteToFirebase();
+}
+
+// 적용하기 옵션 토글
+function toggleApplyOption(idx, dk, ref, title){
+  const noteIdx=myNotes.findIndex(n=>n.date===dk);
+  let note;
+  if(noteIdx>=0){ note=myNotes[noteIdx]; }
+  else { note={date:dk,ref,title,godSelected:[],applySelected:[],apply:''}; myNotes.unshift(note); myNotes.sort((a,b)=>b.date.localeCompare(a.date)); }
+  if(!note.applySelected) note.applySelected=[];
+  const pos=note.applySelected.indexOf(idx);
+  if(pos>=0) note.applySelected.splice(pos,1);
+  else note.applySelected.push(idx);
+  note.ref=ref; note.title=title;
+  localStorage.setItem('my_devotion_notes',JSON.stringify(myNotes));
+  document.querySelectorAll('.apply-option').forEach((btn,i)=>{
+    btn.classList.toggle('selected', note.applySelected.includes(i));
+  });
+  updateCompleteBar();
+  saveNoteToFirebase();
+}
+
+function saveSection(dk,field,ref,title){
+  const ta=document.getElementById('input-'+field);
+  if(!ta)return;
+  const val=ta.value.trim();
+  const idx=myNotes.findIndex(n=>n.date===dk);
+  if(idx>=0){myNotes[idx][field]=val;myNotes[idx].ref=ref;myNotes[idx].title=title;}
+  else{const o={date:dk,ref,title,god:'',apply:''};o[field]=val;myNotes.unshift(o);myNotes.sort((a,b)=>b.date.localeCompare(a.date));}
+  localStorage.setItem('my_devotion_notes',JSON.stringify(myNotes));
+  showToast('저장되었어요 🙏');
+}
+
+function renderDevotion(data){
+  document.getElementById('loadingState').style.display='none';
+  const el=document.getElementById('devotionContent');
+  el.style.display='block';
+  hlMode=false; eraseMode=false;
+  document.body.classList.remove('erase-mode');
+  document.getElementById('headerDate').textContent=fmtDate(data['날짜']);
+  document.getElementById('headerRef').textContent=data['본문']||'';
+  document.getElementById('headerTitle').textContent=data['제목']||'';
+  document.documentElement.style.setProperty('--fs',fontSize+'px');
+
+  const dk=dateKey(data['날짜']);
+  const noteData=getNoteData(dk);
+  const savedHlData=highlights[dk]||null;
+  const verseHtml=buildVerseHtml(data['말씀']||'', savedHlData);
+  const r=esc(data['본문']||''), t=esc(data['제목']||'');
+
+  el.innerHTML=`
+    <div class="date-nav" style="margin-top:8px;flex-direction:column;gap:0;padding-bottom:0;">
+      <div style="display:flex;align-items:center;justify-content:space-between;width:100%;padding:10px 0;">
+        <button class="nav-arrow" onclick="moveDate(-1)" ${curIdx===0?'disabled':''}>← 이전</button>
+        <div class="nav-center">
+          <div class="nav-date-text">${fmtDate(data['날짜'])}</div>
+          <div class="nav-day">${fmtDay(data['날짜'])}</div>
+        </div>
+        <button class="nav-arrow" onclick="moveDate(1)" ${curIdx===validData.length-1?'disabled':''}>다음 →</button>
+      </div>
+      <div id="weekTracker" style="width:100%;"></div>
+    </div>
+
+    <div class="toolbar">
+      <div class="fs-group">
+        <span class="fs-label-s">가</span>
+        <button class="fs-btn" onclick="changeFs(-1)">−</button>
+        <span class="fs-val" id="fsVal">${fontSize}px</span>
+        <button class="fs-btn" onclick="changeFs(1)">+</button>
+        <span class="fs-label-l">가</span>
+      </div>
+      <div class="hl-group">
+        <button class="hl-btn" id="hlBtn" onclick="toggleHl()">✏️ 밑줄 긋기</button>
+        <button class="hl-undo-btn" id="hlEraseBtn" onclick="toggleErase()">🗑 밑줄 취소</button>
+      </div>
+    </div>
+
+    <div class="section-card verse-card fade-in">
+      <div class="card-header">
+        <span class="card-icon">auto_stories</span>
+        <span class="card-title">오늘의 말씀</span>
+        <span class="verse-badge">새번역</span>
+      </div>
+      <div class="card-body" style="padding-top:8px;">
+        ${data['제목']?`<div style="font-size:22px;font-weight:700;color:var(--text);font-family:'Noto Sans KR',sans-serif;letter-spacing:-0.5px;margin-top:0;margin-bottom:4px;">${escHtml(data['제목'])}</div>`:''}
+        <div class="verse-ref-line" style="margin-top:0;">${escHtml(data['본문']||'')}</div>
+        <div class="verse-body" id="verseBody">${verseHtml}</div>
+      </div>
+    </div>
+
+    <div class="finish-bar" id="finishBar">
+      <button class="finish-btn" onclick="finishHl()">✕ &nbsp;마치기</button>
+    </div>
+
+    ${data['살펴보기']?`
+    <div class="section-card fade-in">
+      <div class="card-header"><span class="card-icon">find_in_page</span><span class="card-title">살펴보기</span></div>
+      <div class="card-body">${formatContent(data['살펴보기'])}</div>
+    </div>`:''}
+
+    ${(data['하나님1']||data['하나님2']||data['하나님3']||data['하나님4'])?`
+    <div class="input-card fade-in">
+      <div class="card-header"><span class="card-icon">lightbulb</span><span class="card-title">본문에 나타난 하나님</span></div>
+      <div class="card-body">
+        <div class="god-options">
+          ${[data['하나님1'],data['하나님2'],data['하나님3'],data['하나님4']].filter(v=>v&&v.trim()).map((v,i)=>`
+          <button class="god-option${(noteData.godSelected||[]).includes(i)?' selected':''}" onclick="toggleGodOption(${i},'${dk}','${r}','${t}')">${escHtml(v.trim())}</button>`).join('')}
+        </div>
+        <div class="sub-input-section" style="margin-top:4px;">
+          <div class="sub-input-label">내가 발견한 하나님의 모습이 있다면 적어보세요.</div>
+          <textarea class="record-textarea" id="input-god" placeholder="직접 적어보세요..." oninput="autoSaveText('${dk}','god','${r}','${t}')">${noteData.god||''}</textarea>
+        </div>
+      </div>
+    </div>`:``}
+
+    ${data['적용을 돕는 글']?`
+    <div class="section-card fade-in">
+      <div class="card-header"><span class="card-icon">tips_and_updates</span><span class="card-title">적용을 돕는 글</span></div>
+      <div class="card-body">${formatContent(data['적용을 돕는 글'])}</div>
+    </div>`:''}
+
+    ${(data['적용하기1']||data['적용하기2']||data['적용하기3']||data['적용하기4'])?`
+    <div class="input-card fade-in">
+      <div class="card-header"><span class="card-icon">stylus</span><span class="card-title">적용하기</span></div>
+      <div class="card-body">
+        <div class="god-options">
+          ${[data['적용하기1'],data['적용하기2'],data['적용하기3'],data['적용하기4']].filter(v=>v&&v.trim()).map((v,i)=>`
+          <button class="apply-option${(noteData.applySelected||[]).includes(i)?' selected':''}" onclick="toggleApplyOption(${i},'${dk}','${r}','${t}')">${escHtml(v.trim())}</button>`).join('')}
+        </div>
+        <div class="sub-input-section" style="margin-top:4px;">
+          <div class="sub-input-label">나만의 실천방법이 더 있다면 적어보세요. 그리고 실천해 봅시다.</div>
+          <textarea class="record-textarea" id="input-apply" placeholder="직접 적어보세요..." oninput="autoSaveText('${dk}','apply','${r}','${t}')">${noteData.apply||''}</textarea>
+        </div>
+      </div>
+    </div>`:``}
+
+    ${data['기도하기']?`
+    <div class="section-card pray-card fade-in">
+      <div class="card-header"><span class="card-icon">volunteer_activism</span><span class="card-title">기도하기</span></div>
+      <div class="card-body">${escHtml(data['기도하기'])}</div>
+    </div>`:''}
+  `;
+
+  attachVerseTouch();
+  updateCompleteBar();
+}
+
+// 자동 저장 (타이핑 시 즉시)
+let autoSaveTimer = null;
+function autoSaveText(dk, field, ref, title){
+  clearTimeout(autoSaveTimer);
+  autoSaveTimer = setTimeout(()=>{
+    const ta = document.getElementById('input-'+field);
+    if(!ta) return;
+    const val = ta.value;
+    const idx = myNotes.findIndex(n=>n.date===dk);
+    if(idx>=0){ myNotes[idx][field]=val; myNotes[idx].ref=ref; myNotes[idx].title=title; }
+    else {
+      const o={date:dk,ref,title,godSelected:[],applySelected:[],god:'',apply:''};
+      o[field]=val; myNotes.unshift(o);
+      myNotes.sort((a,b)=>b.date.localeCompare(a.date));
+    }
+    localStorage.setItem('my_devotion_notes', JSON.stringify(myNotes));
+  }, 600);
+}
+
+// 실천 체크 토글
+function togglePracticed(date){
+  const idx = myNotes.findIndex(n=>n.date===date);
+  if(idx < 0) return;
+  myNotes[idx].practiced = !myNotes[idx].practiced;
+  localStorage.setItem('my_devotion_notes', JSON.stringify(myNotes));
+  renderHistory();
+}
+
+// 주간 묵상 현황 위젯
+function renderWeekTracker(){
+  const el = document.getElementById('weekTracker');
+  if(!el) return;
+
+  const today = new Date();
+  const day = today.getDay(); // 0=일, 1=월 ...6=토
+  // 이번 주 월요일 구하기
+  const mondayOffset = day === 0 ? -6 : 1 - day;
+  const monday = new Date(today);
+  monday.setDate(today.getDate() + mondayOffset);
+
+  const LABELS = ['월','화','수','목','금','토'];
+  let doneDays = 0;
+  let streak = 0;
+  let streakActive = true;
+
+  const daysHtml = LABELS.map((label, i) => {
+    const d = new Date(monday);
+    d.setDate(monday.getDate() + i);
+    const dk = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    const isToday = dk === (today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0'));
+    const note = myNotes.find(n=>n.date===dk);
+    const isDone = note && ((note.godSelected&&note.godSelected.length>0)||note.god||(note.applySelected&&note.applySelected.length>0)||note.apply);
+
+    if(isDone) doneDays++;
+
+    // 연속 묵상 계산 (오늘 포함 뒤에서부터)
+    const isPast = d <= today;
+    if(isPast){
+      if(isDone && streakActive) streak++;
+      else if(!isDone && isToday){} // 오늘 아직 안했어도 패스
+      else if(!isDone) streakActive = false;
+    }
+
+    return `<div class="week-day${isToday?' today':''}${isDone?' done':''}">
+      <span class="week-day-label">${label}</span>
+      <div class="week-day-circle">
+        ${isDone?'<span class="week-day-check">check</span>':String(d.getDate())}
+      </div>
+    </div>`;
+  }).join('');
+
+  el.innerHTML = `
+    <div class="week-tracker">
+      <div class="week-days">${daysHtml}</div>
+    </div>`;
+}
+
+// 묵상완료 버튼 — 내 묵상 탭으로 이동
+function completeDevotion(){
+  showToast('묵상이 저장되었어요 🙏');
+  // 버튼 즉시 숨기기
+  const bar = document.getElementById('completeBar');
+  if(bar) bar.classList.remove('show');
+  setTimeout(()=>{
+    const histBtn = document.querySelector('.tab-btn:nth-child(2)');
+    if(histBtn) switchTab('history', histBtn);
+  }, 600);
+}
+
+// 기록이 있으면 묵상완료 버튼 표시
+function updateCompleteBar(){
+  renderWeekTracker();
+  if(!validData[curIdx]) return;
+  const dk = dateKey(validData[curIdx]['날짜']);
+  const note = myNotes.find(n=>n.date===dk);
+  const hasContent = note && (
+    (note.godSelected&&note.godSelected.length>0) ||
+    note.god ||
+    (note.applySelected&&note.applySelected.length>0) ||
+    note.apply
+  );
+  const bar = document.getElementById('completeBar');
+  if(bar) bar.classList.toggle('show', !!hasContent);
+}
+
+function renderHistory(){
+  const el=document.getElementById('historyList');
+  const filled=myNotes.filter(n=>
+    (n.godSelected&&n.godSelected.length>0)||n.god||
+    (n.applySelected&&n.applySelected.length>0)||n.apply
+  );
+  if(filled.length===0){
+    el.innerHTML='<div class="empty"><div class="empty-icon">📖</div><div class="empty-text">아직 저장된 묵상이 없어요.<br>오늘 말씀을 읽고 첫 묵상을 기록해보세요!</div></div>';
+    return;
+  }
+
+  // 구글 시트 데이터에서 실제 하나님/적용 텍스트 가져오기
+  function getGodText(note, idx){
+    const row = allData.find(r => {
+      const d=new Date(r['날짜']);
+      const dk=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      return dk === note.date;
+    });
+    if(!row) return '';
+    return (row[`하나님${idx+1}`]||'').trim();
+  }
+  function getApplyText(note, idx){
+    const row = allData.find(r => {
+      const d=new Date(r['날짜']);
+      const dk=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      return dk === note.date;
+    });
+    if(!row) return '';
+    return (row[`적용하기${idx+1}`]||'').trim();
+  }
+
+  el.innerHTML=filled.map(n=>`
+    <div class="history-item fade-in">
+      <div class="hist-check-row">
+        <div>
+          <div class="hist-date">${n.date}</div>
+          <div class="hist-ref">${n.ref||''}${n.title?' · '+n.title:''}</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:4px;">
+          <span style="font-size:10px;color:var(--text-soft);font-weight:500;letter-spacing:-0.2px;">오늘, 묵상대로</span>
+          <button class="hist-check-btn${n.practiced?' checked':''}" onclick="togglePracticed('${n.date}')">
+            <span class="hist-check-icon">${n.practiced?'check_circle':'radio_button_unchecked'}</span>
+            <span>${n.practiced?'실천했어요!':'실천했나요?'}</span>
+          </button>
+        </div>
+      </div>
+
+      ${((n.godSelected&&n.godSelected.length>0)||n.god)?`
+        <div class="hist-section-label">✨ 본문에 나타난 하나님</div>
+        ${(n.godSelected&&n.godSelected.length>0)?
+          n.godSelected.map(i=>{
+            const txt=getGodText(n,i);
+            return txt?`<div class="hist-note" style="border-left:3px solid var(--green);padding-left:10px;margin-top:4px;">${txt}</div>`:'';
+          }).join('')
+        :''}
+        ${n.god?`<div class="hist-note" style="border-left:3px solid var(--green);padding-left:10px;margin-top:4px;">${escHtml(n.god)}</div>`:''}
+      `:''}
+
+      ${((n.applySelected&&n.applySelected.length>0)||n.apply)?`
+        <div class="hist-section-label" style="margin-top:10px;">✍️ 적용하기</div>
+        ${(n.applySelected&&n.applySelected.length>0)?
+          n.applySelected.map(i=>{
+            const txt=getApplyText(n,i);
+            return txt?`<div class="hist-note" style="border-left:3px solid var(--brown-light);padding-left:10px;margin-top:4px;">${txt}</div>`:'';
+          }).join('')
+        :''}
+        ${n.apply?`<div class="hist-note" style="border-left:3px solid var(--brown-light);padding-left:10px;margin-top:4px;">${escHtml(n.apply)}</div>`:''}
+      `:''}
+      <div style="display:flex;justify-content:flex-end;margin-top:12px;padding-top:10px;border-top:1px solid var(--beige-dark);">
+        <button onclick="deleteMyNote('${n.date}')" style="background:none;border:none;cursor:pointer;color:var(--text-soft);display:flex;align-items:center;gap:4px;font-size:12px;font-family:'Noto Sans KR',sans-serif;">
+          <span class="material-symbols-outlined" style="font-size:16px;font-variation-settings:'FILL' 0,'wght' 300;">delete</span>
+          삭제
+        </button>
+      </div>
+    </div>`).join('');
+}
+
+// 내 묵상 삭제
+function deleteMyNote(date){
+  if(!confirm('이 날의 묵상 기록을 삭제할까요?')) return;
+  myNotes = myNotes.filter(n=>n.date!==date);
+  localStorage.setItem('my_devotion_notes', JSON.stringify(myNotes));
+  // Firebase에서도 삭제
+  if(currentUser){
+    db.ref('notes/'+currentUser.name+'/'+date).remove();
+  }
+  renderHistory();
+  updateCompleteBar();
+  showToast('묵상이 삭제되었어요');
+}
+
+// 기도제목 — localStorage 기반
+let prayers = JSON.parse(localStorage.getItem('prayers') || '[]');
+
+function renderPrayers(){
+  const el = document.getElementById('prayerList');
+  if(!el) return;
+  if(prayers.length === 0){
+    el.innerHTML = '<div class="empty" style="padding:30px 0;"><div class="empty-text">아직 기도제목이 없어요.<br>첫 번째 기도제목을 나눠보세요 🙏</div></div>';
+    return;
+  }
+  el.innerHTML = prayers.slice().reverse().map((p,ri)=>{
+    const i = prayers.length - 1 - ri;
+    return `
+    <div class="prayer-item">
+      <div class="prayer-item-header">
+        <span class="prayer-item-name">${escHtml(p.name||'익명')}</span>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span class="prayer-item-date">${p.date}</span>
+          ${p.name && p.name===(document.getElementById('prayerName')?.value||'').trim()?`
+          <button class="prayer-delete-btn" onclick="deletePrayer(${i})" title="삭제">delete</button>
+          `:''}
+        </div>
+      </div>
+      <div class="prayer-item-content">${escHtml(p.content||'')}</div>
+      <div style="display:flex;justify-content:flex-end;margin-top:8px;">
+        <button class="prayer-amen-btn${p.prayed?' prayed':''}" onclick="toggleAmen(${i})">
+          <span class="material-symbols-outlined" style="font-size:14px;">${p.prayed?'favorite':'favorite_border'}</span>
+          ${p.prayed?'함께 기도했어요':'함께 기도할게요'} ${p.count>0?'('+p.count+')':''}
+        </button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// 기기 고유 ID — 내가 올린 글 식별용
+function getDeviceId(){
+  let id = localStorage.getItem('device_id');
+  if(!id){ id = 'dev_' + Date.now() + '_' + Math.random().toString(36).slice(2,7); localStorage.setItem('device_id', id); }
+  return id;
+}
+
+function submitPrayer(){
+  const name = (document.getElementById('prayerName').value||'').trim();
+  const content = (document.getElementById('prayerContent').value||'').trim();
+  if(!content){ showToast('기도제목을 입력해주세요'); return; }
+  const today = new Date();
+  const dateStr = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+  prayers.push({ name: name||'익명', content, date: dateStr, prayed: false, count: 0 });
+  localStorage.setItem('prayers', JSON.stringify(prayers));
+  document.getElementById('prayerContent').value = '';
+  // 이름은 유지 — 삭제 버튼 표시 위해
+  renderPrayers();
+  showToast('기도제목이 등록되었어요 🙏');
+}
+
+function deletePrayer(idx){
+  if(!prayers[idx]) return;
+  const myName = (document.getElementById('prayerName')?.value||'').trim();
+  if(!myName || prayers[idx].name !== myName){ showToast('이름을 입력하면 본인 기도제목을 삭제할 수 있어요'); return; }
+  if(!confirm('기도제목을 삭제할까요?')) return;
+  prayers.splice(idx, 1);
+  localStorage.setItem('prayers', JSON.stringify(prayers));
+  renderPrayers();
+  showToast('삭제되었어요');
+}
+
+function toggleAmen(idx){
+  if(!prayers[idx]) return;
+  prayers[idx].prayed = !prayers[idx].prayed;
+  if(prayers[idx].prayed) prayers[idx].count = (prayers[idx].count||0) + 1;
+  else prayers[idx].count = Math.max(0, (prayers[idx].count||1) - 1);
+  localStorage.setItem('prayers', JSON.stringify(prayers));
+  renderPrayers();
+}
+
+// =====================
+// 카카오 초기화
+// =====================
+
+
+// 카카오 리다이렉트 처리
+// =====================
+// Firebase 설정
+// =====================
+const FB_CONFIG = {
+  databaseURL: "https://with-his-word-73048-default-rtdb.asia-southeast1.firebasedatabase.app"
+};
+firebase.initializeApp(FB_CONFIG);
+const db = firebase.database();
+
+
+
+// =====================
+// 로그인 상태
+// =====================
+let currentUser = null; // { name, pin }
+
+function switchLoginTab(tab){
+  document.getElementById('tabSignin').classList.toggle('active', tab==='signin');
+  document.getElementById('tabSignup').classList.toggle('active', tab==='signup');
+  document.getElementById('loginForm').style.display = tab==='signin'?'block':'none';
+  document.getElementById('signupForm').style.display = tab==='signup'?'block':'none';
+}
+
+async function doSignup(){
+  const name = (document.getElementById('signupName').value||'').trim();
+  const pin = (document.getElementById('signupPin').value||'').trim();
+  const pin2 = (document.getElementById('signupPin2').value||'').trim();
+  const err = document.getElementById('signupError');
+  if(name.length < 2){ err.textContent='닉네임은 2자 이상이에요'; return; }
+  if(!/^\d{4}$/.test(pin)){ err.textContent='PIN은 숫자 4자리예요'; return; }
+  if(pin !== pin2){ err.textContent='PIN이 일치하지 않아요'; return; }
+  err.textContent='';
+  const snap = await db.ref('users/'+name).once('value');
+  if(snap.exists()){ err.textContent='이미 사용 중인 닉네임이에요'; return; }
+  await db.ref('users/'+name).set({ pin });
+  loginSuccess(name);
+}
+
+async function doLogin(){
+  const name = (document.getElementById('loginName').value||'').trim();
+  const pin = (document.getElementById('loginPin').value||'').trim();
+  const err = document.getElementById('loginError');
+  if(!name){ err.textContent='닉네임을 입력해주세요'; return; }
+  if(!pin){ err.textContent='PIN을 입력해주세요'; return; }
+  err.textContent='확인 중...';
+  const snap = await db.ref('users/'+name).once('value');
+  if(!snap.exists()){ err.textContent='존재하지 않는 닉네임이에요'; return; }
+  if(snap.val().pin !== pin){ err.textContent='PIN이 맞지 않아요'; return; }
+  loginSuccess(name);
+}
+
+function loginSuccess(name){
+  currentUser = { name };
+  localStorage.setItem('currentUser', name);
+  // 최근 닉네임 목록 저장 (최대 5개)
+  let recentList = JSON.parse(localStorage.getItem('recentNames')||'[]');
+  recentList = recentList.filter(n=>n!==name);
+  recentList.unshift(name);
+  recentList = recentList.slice(0,5);
+  localStorage.setItem('recentNames', JSON.stringify(recentList));
+
+  document.getElementById('loginOverlay').style.display = 'none';
+  document.getElementById('userBadge').style.display = 'flex';
+  document.getElementById('userBadgeName').textContent = name;
+  // 내 묵상 불러오기
+  loadMyNotes();
+  // 기도제목 실시간 구독
+  listenPrayers();
+  // 교회일정 실시간 구독
+  listenEvents();
+  // 관리자면 관리자 패널 표시
+  if(name === ADMIN_NAME) showAdminPanel();
+}
+
+function showLogout(){
+  if(confirm(currentUser.name + '님, 로그아웃 할까요?')){
+    currentUser = null;
+    localStorage.removeItem('currentUser');
+    document.getElementById('userBadge').style.display = 'none';
+    document.getElementById('loginOverlay').style.display = 'flex';
+  }
+}
+
+// =====================
+// 내 묵상 — Firebase
+// =====================
+function loadMyNotes(){
+  if(!currentUser) return;
+  db.ref('notes/'+currentUser.name).once('value').then(snap=>{
+    if(snap.exists()){
+      const data = snap.val();
+      myNotes = Object.values(data).sort((a,b)=>b.date.localeCompare(a.date));
+      localStorage.setItem('my_devotion_notes', JSON.stringify(myNotes));
+    }
+    updateCompleteBar();
+  });
+}
+
+function saveNoteToFirebase(){
+  if(!currentUser) return;
+  const obj = {};
+  myNotes.forEach(n=>{ obj[n.date] = n; });
+  db.ref('notes/'+currentUser.name).set(obj);
+}
+
+// autoSaveText 후 Firebase 저장
+const _origAutoSave = autoSaveText;
+function autoSaveText(dk, field, ref, title){
+  clearTimeout(autoSaveTimer);
+  autoSaveTimer = setTimeout(()=>{
+    const ta = document.getElementById('input-'+field);
+    if(!ta) return;
+    const val = ta.value;
+    const idx = myNotes.findIndex(n=>n.date===dk);
+    if(idx>=0){ myNotes[idx][field]=val; myNotes[idx].ref=ref; myNotes[idx].title=title; }
+    else {
+      const o={date:dk,ref,title,godSelected:[],applySelected:[],god:'',apply:''};
+      o[field]=val; myNotes.unshift(o);
+      myNotes.sort((a,b)=>b.date.localeCompare(a.date));
+    }
+    localStorage.setItem('my_devotion_notes', JSON.stringify(myNotes));
+    updateCompleteBar();
+    saveNoteToFirebase();
+  }, 800);
+}
+
+
+
+// =====================
+// 기도제목 — Firebase 실시간
+// =====================
+function listenPrayers(){
+  db.ref('prayers').on('value', snap=>{
+    if(snap.exists()){
+      const data = snap.val();
+      prayers = Object.entries(data)
+        .map(([key, val])=>({...val, fbKey: key}))
+        .sort((a,b)=>b.date.localeCompare(a.date)||(b.ts||0)-(a.ts||0));
+    } else {
+      prayers = [];
+    }
+    const el = document.getElementById('prayerList');
+    if(el) renderPrayers();
+  });
+}
+
+// submitPrayer Firebase 버전으로 교체
+function submitPrayer(){
+  const nameInput = (document.getElementById('prayerName').value||'').trim();
+  const content = (document.getElementById('prayerContent').value||'').trim();
+  if(!content){ showToast('기도제목을 입력해주세요'); return; }
+  const today = new Date();
+  const dateStr = `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,'0')}-${String(today.getDate()).padStart(2,'0')}`;
+  const newPrayer = {
+    name: nameInput || '익명',
+    author: currentUser ? currentUser.name : null,
+    content: content,
+    date: dateStr,
+    ts: Date.now(),
+    prayed: false,
+    count: 0
+  };
+  db.ref('prayers').push(newPrayer);
+  document.getElementById('prayerContent').value = '';
+  showToast('기도제목이 등록되었어요 🙏');
+}
+
+// deletePrayer Firebase 버전
+function deletePrayer(fbKey, author){
+  if(!currentUser){ showToast('로그인 후 삭제할 수 있어요'); return; }
+  if(author !== currentUser.name && currentUser.name !== ADMIN_NAME){ showToast('본인이 올린 기도제목만 삭제할 수 있어요'); return; }
+  if(!confirm('기도제목을 삭제할까요?')) return;
+  db.ref('prayers/'+fbKey).remove();
+  showToast('삭제되었어요');
+}
+
+// toggleAmen Firebase 버전 — 닉네임별 독립 체크
+function toggleAmen(fbKey){
+  if(!currentUser){ showToast('로그인 후 기도할 수 있어요'); return; }
+  const myName = currentUser.name;
+  db.ref('prayers/'+fbKey+'/prayedBy').once('value').then(snap=>{
+    const prayedBy = snap.val() || {};
+    if(prayedBy[myName]){
+      // 취소
+      delete prayedBy[myName];
+    } else {
+      // 추가
+      prayedBy[myName] = true;
+    }
+    const count = Object.keys(prayedBy).length;
+    db.ref('prayers/'+fbKey).update({ prayedBy, count });
+  });
+}
+
+// renderPrayers Firebase 버전으로 교체
+function renderPrayers(){
+  const el = document.getElementById('prayerList');
+  if(!el) return;
+  if(!prayers||prayers.length===0){
+    el.innerHTML='<div class="empty" style="padding:30px 0;"><div class="empty-text">아직 기도제목이 없어요.<br>첫 번째 기도제목을 나눠보세요 🙏</div></div>';
+    return;
+  }
+  el.innerHTML = prayers.map(p=>`
+    <div class="prayer-item">
+      <div class="prayer-item-header">
+        <span class="prayer-item-name">${escHtml(p.name||'익명')}</span>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <span class="prayer-item-date">${p.date}</span>
+          ${(currentUser && (p.author === currentUser.name || currentUser.name === ADMIN_NAME))?`
+          <button class="prayer-delete-btn" onclick="deletePrayer('${p.fbKey}','${p.author}')" title="삭제">delete</button>
+          `:''}
+        </div>
+      </div>
+      <div class="prayer-item-content">${escHtml(p.content||'')}</div>
+      <div style="display:flex;justify-content:flex-end;margin-top:8px;">
+        <button class="prayer-amen-btn${(currentUser && p.prayedBy && p.prayedBy[currentUser.name])?' prayed':''}" onclick="toggleAmen('${p.fbKey}')">
+          <span class="material-symbols-outlined" style="font-size:14px;">${(currentUser && p.prayedBy && p.prayedBy[currentUser.name])?'favorite':'favorite_border'}</span>
+          ${(currentUser && p.prayedBy && p.prayedBy[currentUser.name])?'함께 기도했어요':'함께 기도할게요'} ${p.count>0?'('+p.count+')':''}
+        </button>
+      </div>
+    </div>`).join('');
+}
+
+// 자동 로그인 (이전 세션 복원)
+// 로그인 화면 닉네임 자동완성
+function initLoginForm(){
+  const recentList = JSON.parse(localStorage.getItem('recentNames')||'[]');
+  const loginName = document.getElementById('loginName');
+  if(loginName && recentList.length > 0){
+    loginName.value = recentList[0];
+    // 드롭다운 표시
+    loginName.addEventListener('focus', ()=>{
+      if(recentList.length <= 1) return;
+      const dd = document.getElementById('recentNames');
+      dd.style.display = 'block';
+      dd.innerHTML = recentList.map(n=>`
+        <div onclick="selectName('${n}')" style="padding:10px 14px;font-size:14px;cursor:pointer;color:var(--text);border-bottom:1px solid var(--beige-dark);">${n}</div>
+      `).join('');
+    });
+    loginName.addEventListener('blur', ()=>{
+      setTimeout(()=>{ const dd=document.getElementById('recentNames'); if(dd) dd.style.display='none'; }, 200);
+    });
+  }
+}
+function selectName(name){
+  document.getElementById('loginName').value = name;
+  document.getElementById('recentNames').style.display = 'none';
+  document.getElementById('loginPin').focus();
+}
+
+// 관리자 패널
+function showAdminPanel(){
+  const histPanel = document.getElementById('panel-history');
+  if(!histPanel || document.getElementById('adminPanel')) return;
+  const panel = document.createElement('div');
+  panel.id = 'adminPanel';
+  panel.className = 'admin-panel';
+  panel.innerHTML = `
+    <div class="admin-panel-title">
+      <span class="material-symbols-outlined" style="font-size:18px;">admin_panel_settings</span>
+      관리자 메뉴
+    </div>
+    <div id="memberList"><div style="font-size:13px;color:var(--text-soft);">불러오는 중...</div></div>
+  `;
+  histPanel.insertBefore(panel, histPanel.firstChild);
+  // Firebase에서 가입자 목록 불러오기
+  db.ref('users').once('value').then(snap=>{
+    if(!snap.exists()){ document.getElementById('memberList').innerHTML='<div style="font-size:13px;color:var(--text-soft);">가입자 없음</div>'; return; }
+    const members = [];
+    snap.forEach(child=>{ if(child.key !== ADMIN_NAME) members.push(child.key); });
+    document.getElementById('memberList').innerHTML = members.length === 0
+      ? '<div style="font-size:13px;color:var(--text-soft);">가입자 없음</div>'
+      : `<div style="font-size:11px;font-weight:700;color:var(--text-soft);margin-bottom:8px;">총 ${members.length}명</div>`
+        + members.map(m=>`
+        <div class="admin-member-item">
+          <span class="admin-member-name">${m}</span>
+          <span class="admin-member-badge">멤버</span>
+        </div>`).join('');
+  });
+}
+
+const savedUser = localStorage.getItem('currentUser');
+initLoginForm();
+
+if(savedUser){
+  db.ref('users/'+savedUser).once('value').then(snap=>{
+    if(snap.exists()){
+      loginSuccess(savedUser);
+    } else {
+      localStorage.removeItem('currentUser');
+    }
+  });
+}
+
+// =====================
+// 교회일정
+// =====================
+const ADMIN_NAME = '관리자'; // 이 닉네임으로 로그인하면 일정 추가/삭제 가능
+let calYear = new Date().getFullYear();
+let calMonth = new Date().getMonth();
+let calEvents = [];
+let calSelectedDate = null;
+
+// 선택된 카테고리
+let selectedCat = 'church';
+
+function selectCat(cat){
+  selectedCat = cat;
+  ['church','birthday','school'].forEach(c=>{
+    const btn = document.getElementById('cat-'+c);
+    if(!btn) return;
+    const colors = {
+      church: {border:'var(--green)',bg:'#eef4f0',color:'var(--green)'},
+      birthday: {border:'#e74c8b',bg:'#fde8f2',color:'#e74c8b'},
+      school: {border:'#2471a3',bg:'#e8f2fb',color:'#2471a3'}
+    };
+    if(c===cat){
+      btn.style.borderColor=colors[c].border;
+      btn.style.background=colors[c].bg;
+      btn.style.color=colors[c].color;
+    } else {
+      btn.style.borderColor='var(--border)';
+      btn.style.background='var(--beige)';
+      btn.style.color='var(--text-soft)';
+    }
+  });
+}
+
+// Firebase 일정 실시간 구독
+function listenEvents(){
+  db.ref('events').on('value', snap=>{
+    calEvents = [];
+    if(snap.exists()){
+      snap.forEach(child=>{
+        calEvents.push({...child.val(), fbKey: child.key});
+      });
+      calEvents.sort((a,b)=>(a.dateStart||a.date||'').localeCompare(b.dateStart||b.date||''));
+    }
+    renderCalendar();
+  });
+}
+
+function calMove(dir){
+  calMonth += dir;
+  if(calMonth > 11){ calMonth=0; calYear++; }
+  if(calMonth < 0){ calMonth=11; calYear--; }
+  calSelectedDate = null;
+  renderCalendar();
+}
+
+function renderCalendar(){
+  const monthNames = ['1월','2월','3월','4월','5월','6월','7월','8월','9월','10월','11월','12월'];
+  document.getElementById('calMonthLabel').textContent = calYear+'년 '+monthNames[calMonth];
+
+  const today = new Date();
+  const firstDay = new Date(calYear, calMonth, 1).getDay();
+  const lastDate = new Date(calYear, calMonth+1, 0).getDate();
+  const prevLast = new Date(calYear, calMonth, 0).getDate();
+
+  // 이 달 이벤트 — 기간 포함 날짜 매핑
+  const monthStr = calYear+'-'+String(calMonth+1).padStart(2,'0');
+  // 날짜별 카테고리 목록 맵
+  const dateCatMap = {};
+  calEvents.forEach(e=>{
+    const start = e.dateStart || e.date || '';
+    const end = e.dateEnd || start;
+    if(!start) return;
+    let cur = new Date(start);
+    const endD = new Date(end);
+    while(cur <= endD){
+      const ds = cur.getFullYear()+'-'+String(cur.getMonth()+1).padStart(2,'0')+'-'+String(cur.getDate()).padStart(2,'0');
+      if(!dateCatMap[ds]) dateCatMap[ds]=new Set();
+      dateCatMap[ds].add(e.cat||'church');
+      cur.setDate(cur.getDate()+1);
+    }
+  });
+
+  let html = '';
+  for(let i=firstDay-1; i>=0; i--){
+    html += `<div class="cal-day other-month"><span class="cal-day-num">${prevLast-i}</span></div>`;
+  }
+  for(let d=1; d<=lastDate; d++){
+    const dateStr = calYear+'-'+String(calMonth+1).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+    const isToday = d===today.getDate() && calMonth===today.getMonth() && calYear===today.getFullYear();
+    const cats = dateCatMap[dateStr] ? Array.from(dateCatMap[dateStr]) : [];
+    const isSel = calSelectedDate === dateStr;
+    const dotColors = {church:'var(--green)',birthday:'#e74c8b',school:'#2471a3'};
+    const dots = cats.map(c=>`<div class="cal-day-dot" style="background:${dotColors[c]||'var(--brown-light)'};"></div>`).join('');
+    html += `<div class="cal-day${isToday?' today':''}${cats.length?' has-event':''}${isSel?' selected':''}" onclick="selectDate('${dateStr}')">
+      <span class="cal-day-num">${d}</span>
+      ${dots?`<div class="cal-day-dots">${dots}</div>`:''}
+    </div>`;
+  }
+  // 다음 달
+  const total = firstDay + lastDate;
+  const remain = total % 7 === 0 ? 0 : 7 - (total%7);
+  for(let d=1; d<=remain; d++){
+    html += `<div class="cal-day other-month"><span class="cal-day-num">${d}</span></div>`;
+  }
+  document.getElementById('calDays').innerHTML = html;
+
+  // 일정 목록
+  renderEventList();
+
+  // 관리자 일정 추가 카드
+  const addCard = document.getElementById('eventAddCard');
+  if(addCard) addCard.style.display = (currentUser && currentUser.name===ADMIN_NAME) ? 'block' : 'none';
+}
+
+function selectDate(dateStr){
+  calSelectedDate = calSelectedDate===dateStr ? null : dateStr;
+  renderCalendar();
+}
+
+function renderEventList(){
+  const el = document.getElementById('calEventList');
+  const label = document.getElementById('calEventLabel');
+  if(!el) return;
+
+  let filtered;
+  if(calSelectedDate){
+    // 선택한 날짜가 기간 안에 포함된 일정
+    filtered = calEvents.filter(e=>{
+      const s = e.dateStart||e.date||'';
+      const en = e.dateEnd||s;
+      return s <= calSelectedDate && calSelectedDate <= en;
+    });
+    label.textContent = calSelectedDate + ' 일정';
+  } else {
+    // 이번 달에 걸치는 일정
+    const monthStr = calYear+'-'+String(calMonth+1).padStart(2,'0');
+    const monthStart = monthStr+'-01';
+    const monthEnd = monthStr+'-31';
+    filtered = calEvents.filter(e=>{
+      const s = e.dateStart||e.date||'';
+      const en = e.dateEnd||s;
+      return s <= monthEnd && en >= monthStart;
+    });
+    label.textContent = calYear+'년 '+(calMonth+1)+'월 일정';
+  }
+
+  if(filtered.length===0){
+    el.innerHTML='<div class="empty" style="padding:20px 0;"><div class="empty-text">등록된 일정이 없어요</div></div>';
+    return;
+  }
+
+  const isAdmin = currentUser && currentUser.name===ADMIN_NAME;
+  const catLabel = {church:'교회행사',birthday:'생일',school:'학교일정'};
+  const catBadgeClass = {church:'cat-badge-church',birthday:'cat-badge-birthday',school:'cat-badge-school'};
+  const catItemClass = {church:'cat-church',birthday:'cat-birthday',school:'cat-school'};
+  el.innerHTML = filtered.map(e=>{
+    const start = e.dateStart||e.date||'';
+    const end = e.dateEnd||start;
+    const dateRange = start===end ? start : start+' ~ '+end;
+    const cat = e.cat||'church';
+    return `
+    <div class="event-item ${catItemClass[cat]||'cat-church'}">
+      <div class="event-item-left">
+        <div class="event-item-date">
+          ${dateRange}${e.time?' · '+e.time:''}
+          <span class="cat-badge ${catBadgeClass[cat]||'cat-badge-church'}">${catLabel[cat]||'교회행사'}</span>
+        </div>
+        <div class="event-item-title">${escHtml(e.title||'')}</div>
+        ${e.place?`<div class="event-item-meta">📍 ${escHtml(e.place)}</div>`:''}
+      </div>
+      ${isAdmin?`<button class="event-delete-btn" onclick="deleteEvent('${e.fbKey}')">delete</button>`:''}
+    </div>`;
+  }).join('');
+}
+
+function addEvent(){
+  const title = (document.getElementById('evTitle').value||'').trim();
+  const dateStart = document.getElementById('evDateStart').value;
+  const dateEnd = document.getElementById('evDateEnd').value || dateStart;
+  const time = (document.getElementById('evTime').value||'').trim();
+  const place = (document.getElementById('evPlace').value||'').trim();
+  if(!title){ showToast('일정 제목을 입력해주세요'); return; }
+  if(!dateStart){ showToast('시작일을 선택해주세요'); return; }
+  if(dateEnd < dateStart){ showToast('종료일이 시작일보다 빠를 수 없어요'); return; }
+  db.ref('events').push({ title, dateStart, dateEnd, time, place, cat: selectedCat, createdAt: Date.now() });
+  document.getElementById('evTitle').value='';
+  document.getElementById('evDateStart').value='';
+  document.getElementById('evDateEnd').value='';
+  document.getElementById('evTime').value='';
+  document.getElementById('evPlace').value='';
+  showToast('일정이 등록되었어요 📅');
+}
+
+function deleteEvent(fbKey){
+  if(!confirm('일정을 삭제할까요?')) return;
+  db.ref('events/'+fbKey).remove();
+  showToast('삭제되었어요');
+}
+
+// 가로/세로 전환 시 재렌더
+window.addEventListener('orientationchange', function(){
+  setTimeout(()=>{
+    const activePanel = document.querySelector('.panel.active');
+    if(!activePanel) return;
+    if(activePanel.id === 'panel-calendar') renderCalendar();
+    if(activePanel.id === 'panel-devotion') {
+      document.documentElement.style.setProperty('--fs', fontSize+'px');
+    }
+  }, 300);
+});
+
+loadData();
+</script>
+</body>
+</html>
